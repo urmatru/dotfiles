@@ -78,3 +78,4 @@ function! ToggleLogTab()
 endfunction
 
 command! Log call ToggleLogTab()
+nnoremap <silent> <F4> :Log<CR>
